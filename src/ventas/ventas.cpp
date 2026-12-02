@@ -3,6 +3,7 @@
 #include <usuarios/validaciones.h>
 #include <ventas/persistenciaVentas.h>
 #include <usuarios/autenticacion.h>
+#include <iostream>
 
 
 int ventas::gestorVentas::asignarID(){
@@ -50,9 +51,7 @@ bool ventas::gestorVentas::agregarVenta(const Venta& venta){
 
     if(usuarios::autenticacion::usuarioExiste(venta.usuario) && ventas::validaciones::validarVenta(venta)){
 
-
         estado = ventas::persistencia::agregarVentaArchivo(venta);
-
 
     }
 
@@ -66,6 +65,8 @@ bool ventas::gestorVentas::eliminarVenta(const Venta& venta){
     bool estado = false;
 
     if(usuarios::autenticacion::usuarioExiste(venta.usuario) && ventas::validaciones::validarVenta(venta)){
+
+        std::cout<<"Entro aqui"<<std::endl;
 
         estado = ventas::persistencia::eliminarVenta(venta.id);
     }
@@ -88,18 +89,9 @@ bool ventas::gestorVentas::modificarVenta(const Venta& venta, const std::string&
     
                 estado = ventas::persistencia::modificarVenta(venta.id,modificacion,campo);
     
-    
             }
     
-    
-    
         }
-
-
-
-
-
-
 
     }
 
@@ -116,14 +108,8 @@ void ventas::gestorVentas::mostrarVentas(const Venta& venta){
 
     if(usuarios::autenticacion::usuarioExiste(venta.usuario) && ventas::validaciones::validarVenta(venta)){
 
-
         ventas::persistencia::mostrarVenta(venta.id);
 
-
-
     }
-
-
-
 
 }

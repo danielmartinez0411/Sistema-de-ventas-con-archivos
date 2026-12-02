@@ -11,6 +11,8 @@ namespace ventas{
 
         std::string convertirEstadoATexto(const ESTADO& estado);
 
+        ventas::MODIFICAR convertirEnteroAModificar(const int& opcion);
+
 
     }
 

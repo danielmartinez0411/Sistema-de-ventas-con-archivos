@@ -21,3 +21,7 @@ ventas::ESTADO ventas::auxiliar::convertirTextoAEstado(const std::string& nombre
 std::string ventas::auxiliar::convertirEstadoATexto(const ESTADO& estado){
     return (estado == ESTADO::exitosa) ? "Exitosa" : "Cancelada";
 }
+
+ventas::MODIFICAR ventas::auxiliar::convertirEnteroAModificar(const int& opcion){
+    return static_cast<ventas::MODIFICAR>(opcion-1);
+}
