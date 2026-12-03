@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
 #include <iostream>
+#include <productos/productos.h>
 
 namespace articulos{
 
@@ -17,6 +18,7 @@ namespace articulos{
         std::string nombreProducto;
         int cantidad;
         float precio;
+        float subTotal;
         ESTADO estado;
 
             Articulo(){
@@ -25,6 +27,16 @@ namespace articulos{
                 cantidad = 0;
                 precio = 0;
                 estado = ESTADO::cancelado;
+            }
+
+
+            Articulo(const int& artID, const productos::Producto& producto, const int& can, const float& prec, const float& subT, const ESTADO& artEstado){
+                id = artID;
+                nombreProducto = producto.nombre;
+                cantidad = can;
+                precio = prec;
+                subTotal = subT;
+                estado = artEstado;
             }
 
 

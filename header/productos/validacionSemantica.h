@@ -14,7 +14,6 @@ namespace productos{
 
         bool validarLogicaProducto(const Producto& producto);
 
-
     }
 
 

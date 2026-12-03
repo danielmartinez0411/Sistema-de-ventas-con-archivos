@@ -14,25 +14,11 @@ int main(){
 
     /*
     
-      Por el momento termine el modulo ventas.
-
-      ahora toca trabajar con el modulo de articulos
-
-      articulo sera el objeto incluido en la venta, osea el producto de la venta.
-    
-
-      recordar:
-
-      conectar productos con articulos,si un producto se ve afectado
-
-      que el articulo tambien.
-
-      si es eliminado, que se elimine el articulo
-
-      si el precio del producto cambia, que cambie en el articulo tambien.
-    
+      comence a trabajar el modulo articulos, falta probar persistencia y terminar validaciones
     
     */
+
+    std::cout<<"Hola mundo"<<std::endl;
 
 
     return 0;

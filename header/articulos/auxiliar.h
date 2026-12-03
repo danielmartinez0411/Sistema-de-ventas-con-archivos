@@ -1,0 +1,23 @@
+#pragma once
+#include <articulos/articulos.h>
+#include <string>
+
+namespace articulos{
+
+    namespace auxiliar{
+        
+
+        articulos::ESTADO convertirTextoAEstado(const std::string& texto);
+
+        std::string convertirEstadoATexto(const articulos::ESTADO& estado);
+
+
+
+
+
+    }
+
+
+
+
+}
