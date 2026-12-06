@@ -5,6 +5,13 @@
 
 namespace articulos{
 
+    enum class CAMPO{
+        cantidad,
+        precio,
+        estado
+    };
+
+
     enum class ESTADO{
         mayoreo,
         detalle,
@@ -30,8 +37,8 @@ namespace articulos{
             }
 
 
-            Articulo(const int& artID, const productos::Producto& producto, const int& can, const float& prec, const float& subT, const ESTADO& artEstado){
-                id = artID;
+            Articulo(const productos::Producto& producto, const int& can, const float& prec, const float& subT, const ESTADO& artEstado){
+                id = producto.id;
                 nombreProducto = producto.nombre;
                 cantidad = can;
                 precio = prec;

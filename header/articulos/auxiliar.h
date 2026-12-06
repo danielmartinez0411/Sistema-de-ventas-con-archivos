@@ -11,7 +11,7 @@ namespace articulos{
 
         std::string convertirEstadoATexto(const articulos::ESTADO& estado);
 
-
+        std::string obtenerNombreArchivo(const int& ventaID);
 
 
 

@@ -14,7 +14,7 @@ articulos::Articulo articulos::serializacion::convertirLineaArticulo(const std::
 
     std::string campoId,campoPrecio,campoSubTotal,campoNombre,campoEstado, campoCantidad;
 
-    int id = 0, can = 0;
+    int id = 0,can = 0;
     float precio = 0, subTotal = 0;
 
     std::getline(ss,campoId,',');
@@ -28,7 +28,7 @@ articulos::Articulo articulos::serializacion::convertirLineaArticulo(const std::
 
     cambio << campoId << " " << campoCantidad << " " << campoPrecio << " " << campoSubTotal;
 
-    cambio >> id >> can >> precio >> subTotal;
+    cambio >> can >> precio >> subTotal;
 
     articulos::ESTADO estado = articulos::auxiliar::convertirTextoAEstado(campoEstado);
 
@@ -36,7 +36,7 @@ articulos::Articulo articulos::serializacion::convertirLineaArticulo(const std::
     productos::Producto nuevoProducto = productos::funcionalidades::obtenerProductoConNombre(campoNombre);
 
 
-    articulos::Articulo nuevo(id,nuevoProducto,can,precio,subTotal,estado);
+    articulos::Articulo nuevo(nuevoProducto,can,precio,subTotal,estado);
 
     return nuevo;
 }

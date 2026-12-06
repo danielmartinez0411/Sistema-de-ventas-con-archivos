@@ -51,3 +51,13 @@ std::string articulos::auxiliar::convertirEstadoATexto(const articulos::ESTADO& 
 
     return texto;
 }
+
+
+std::string articulos::auxiliar::obtenerNombreArchivo(const int& ventaID){
+    
+    std::string texto;
+
+    texto = "txt/ventas/venta" + std::to_string(ventaID) + ".txt";
+
+    return texto;
+}

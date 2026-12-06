@@ -11,9 +11,7 @@ namespace articulos{
 
         bool precioValido(const int& productoID, const float& precio);
 
-        bool estadoValido(const int& productoID, const ESTADO& estado);
-
-
+        
     }
 
 
