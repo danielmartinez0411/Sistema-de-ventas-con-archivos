@@ -1,0 +1,7 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+    - -I/home/daniel/Sistema-de-ventas-con-archivos/header
+    - -Wall
+    - -Wextra
+    - -Wpedantic

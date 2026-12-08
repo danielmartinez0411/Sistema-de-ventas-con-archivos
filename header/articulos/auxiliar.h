@@ -2,22 +2,16 @@
 #include <articulos/articulos.h>
 #include <string>
 
-namespace articulos{
+namespace articulos {
 
-    namespace auxiliar{
-        
+namespace auxiliar {
 
-        articulos::ESTADO convertirTextoAEstado(const std::string& texto);
+articulos::ESTADO convertirTextoAEstado(const std::string &texto);
 
-        std::string convertirEstadoATexto(const articulos::ESTADO& estado);
+std::string convertirEstadoATexto(const articulos::ESTADO &estado);
 
-        std::string obtenerNombreArchivo(const int& ventaID);
+std::string obtenerNombreArchivo(const int &ventaID);
 
+} // namespace auxiliar
 
-
-    }
-
-
-
-
-}
+} // namespace articulos
