@@ -1,19 +1,12 @@
 #pragma once
 #include "productos/productos.h"
 
+namespace productos {
 
+namespace autenticacion {
 
-namespace productos{
+bool productoExiste(const int &productoID);
 
-    namespace autenticacion{
-
-        bool productoExiste(const int& productoID);
-
-
-
-
-    }
-
-
+}
 
 }

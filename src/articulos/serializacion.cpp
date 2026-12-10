@@ -14,7 +14,7 @@ articulos::Articulo articulos::serializacion::convertirLineaArticulo(const std::
 
     std::string campoId,campoPrecio,campoSubTotal,campoNombre,campoEstado, campoCantidad;
 
-    int id = 0,can = 0;
+    int can = 0;
     float precio = 0, subTotal = 0;
 
     std::getline(ss,campoId,',');
